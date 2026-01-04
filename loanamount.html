@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loan Application - Select Loan</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="header-left">
+        <img src="images/logo.png" alt="FinQuick Logo" class="logo" />
+        <span class="brand-name">FinQuick</span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="loanapplication.html" aria-current="page">Apply</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="progress-indicator">
+        <div class="step">1. Personal Details</div>
+        <div class="step active">2. Select Loan</div>
+        <div class="step">3. Payment</div>
+      </section>
+      <section class="loan-section">
+        <h2 id="welcome-message">Welcome</h2>
+        <div class="loan-buttons">
+          <button onclick="showLoanForm('personal')">
+            <img src="images/personal-loan.png" alt="" /> Personal Loan
+          </button>
+          <button onclick="showLoanForm('business')">
+            <img src="images/business-loan.png" alt="" /> Business Loan
+          </button>
+        </div>
+        <div id="loan-form-container" class="loan-form" style="display: none">
+          <h3 id="loan-type-title"></h3>
+          <div class="input-group">
+            <span class="input-icon"><img src="images/loan-amount-icon.png" alt="" /></span>
+            <input
+              type="number"
+              id="loan-amount"
+              oninput="calculateFee()"
+              required
+              min="0"
+            />
+            <label>Loan Amount (BWP)</label>
+          </div>
+          <p id="fee-display">
+            Processing Fee (15%): BWP <span id="processing-fee">0</span>
+          </p>
+          <button onclick="proceedPayment()" class="cta-btn">Proceed to Payment</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2025 FinQuick. All rights reserved.</p>
+      <nav><a href="#">Terms</a> | <a href="#">Privacy</a></nav>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

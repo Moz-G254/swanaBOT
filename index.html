@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FinQuick Loan Application</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Back Button -->
+    <button class="back-btn" onclick="goBack()" title="Go Back">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M19 12H5m0 0l7 7m-7-7l7-7"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+
+    <header>
+      <div class="header-left">
+        <img src="images/logo.png" alt="FinQuick Logo" class="logo" />
+        <span class="brand-name">FinQuick</span>
+      </div>
+
+      <!-- Hamburger Menu Button -->
+      <button
+        class="hamburger-menu"
+        onclick="toggleSideMenu()"
+        aria-label="Toggle menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="loanapplication.html">Apply</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Side Menu Overlay -->
+    <div class="side-menu-overlay" onclick="closeSideMenu()"></div>
+
+    <!-- Side Menu -->
+    <nav class="side-menu" id="sideMenu">
+      <div class="side-menu-header">
+        <img src="images/logo.png" alt="FinQuick Logo" class="side-menu-logo" />
+        <span class="side-menu-brand">FinQuick</span>
+        <button
+          class="close-menu"
+          onclick="closeSideMenu()"
+          aria-label="Close menu"
+        >
+          ×
+        </button>
+      </div>
+      <ul class="side-menu-links">
+        <li>
+          <a href="index.html"><span>🏠</span> Home</a>
+        </li>
+        <li>
+          <a href="loanapplication.html"><span>📝</span> Apply for Loan</a>
+        </li>
+        <li>
+          <a href="#faq"><span>❓</span> FAQ</a>
+        </li>
+        <li>
+          <a href="#contact"><span>📞</span> Contact</a>
+        </li>
+      </ul>
+
+      <!-- Navigation Steps -->
+      <div class="nav-steps">
+        <h4>Application Steps</h4>
+        <a href="loanapplication.html" class="nav-step-btn">
+          <span class="step-number">1</span>
+          <span class="step-text">Personal Details</span>
+        </a>
+        <a
+          href="#"
+          class="nav-step-btn"
+          onclick="showComingSoon('Select Loan')"
+        >
+          <span class="step-number">2</span>
+          <span class="step-text">Select Loan</span>
+        </a>
+        <a href="#" class="nav-step-btn" onclick="showComingSoon('Payment')">
+          <span class="step-number">3</span>
+          <span class="step-text">Payment</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Rest of your existing HTML content remains the same -->
+    <main>
+      <section class="hero">
+        <h1>Fast, Reliable Loans for Your Needs</h1>
+        <p>
+          Apply online and get your funds quickly.<br />Personal and Business
+          loans available.
+        </p>
+        <a href="loanapplication.html" class="cta-btn">Start Application</a>
+      </section>
+
+      <section class="loan-cards">
+        <div class="loan-card">
+          <img src="images/personal-loan.png" alt="Personal Loan" />
+          <h3>Personal Loan</h3>
+          <p>
+            Quick access to funds for personal use.<br /><strong
+              >From BWP 2,000 to 50,000</strong
+            >
+          </p>
+          <a href="loanapplication.html" class="card-btn">Apply Now</a>
+        </div>
+        <div class="loan-card">
+          <img src="images/business-loan.png" alt="Business Loan" />
+          <h3>Business Loan</h3>
+          <p>
+            Grow your business with flexible financing.<br /><strong
+              >From BWP 20,000 to 500,000</strong
+            >
+          </p>
+          <a href="loanapplication.html" class="card-btn">Apply Now</a>
+        </div>
+      </section>
+
+      <section class="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonial-carousel">
+          <blockquote>
+            "FinQuick made it so easy to get my business loan. Highly
+            recommend!"
+            <cite>– Sarah M.</cite>
+          </blockquote>
+          <blockquote>
+            "Quick approval and funds arrived fast. Excellent service!"
+            <cite>– John T.</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="faq" class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq">
+          <button class="faq-question" aria-expanded="false">
+            How quickly can I get my loan?
+          </button>
+          <div class="faq-answer">
+            Most loans are processed within 24 hours after document
+            verification.
+          </div>
+
+          <button class="faq-question" aria-expanded="false">
+            What documents do I need?
+          </button>
+          <div class="faq-answer">
+            You'll need your national ID, proof of income, and address
+            verification.
+          </div>
+
+          <button class="faq-question" aria-expanded="false">
+            Is my data secure?
+          </button>
+          <div class="faq-answer">
+            Yes, we use bank-grade encryption to protect all your personal data.
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>
+          Email:
+          <a href="mailto:support@finquick.com">support@finquick.com</a> |
+          Phone: +267 123 4567
+        </p>
+        <div class="social-icons">
+          <a
+            href="https://wa.me/254718905441"
+            target="_blank"
+            aria-label="WhatsApp"
+            ><img src="images/whatsapp-icon.png" alt="WhatsApp"
+          /></a>
+          <a href="#"><img src="images/facebook-icon.png" alt="Facebook" /></a>
+          <a href="#"><img src="images/twitter-icon.png" alt="Twitter" /></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 FinQuick. All rights reserved.</p>
+      <nav><a href="#">Terms</a> | <a href="#">Privacy</a></nav>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
